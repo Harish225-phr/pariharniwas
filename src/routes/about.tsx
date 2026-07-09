@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import frontImg from "@/assets/parihar-niwas-front.png.asset.json";
-import aerialImg from "@/assets/parihar-niwas-aerial.png.asset.json";
+import frontImg from "@/assets/parihar-niwas-front.png";
+import aerialImg from "@/assets/parihar-niwas-aerial.png";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { PageHero } from "@/components/page-hero";
@@ -15,8 +15,8 @@ export const Route = createFileRoute("/about")({
       { property: "og:description", content: "A private family residence in the peaceful hills of Kandaghat, Himachal Pradesh." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/about" },
-      { property: "og:image", content: frontImg.url },
-      { name: "twitter:image", content: frontImg.url },
+      { property: "og:image", content: frontImg },
+      { name: "twitter:image", content: frontImg },
     ],
     links: [{ rel: "canonical", href: "/about" }],
   }),
@@ -56,8 +56,8 @@ function About() {
 
       <section className="py-16 md:py-20 px-6 bg-beige/40">
         <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-8">
-          <img src={frontImg.url} alt="Front view of Parihar Niwas residence in Kandaghat" className="rounded-3xl shadow-xl w-full h-full object-cover aspect-[4/3]" loading="lazy" />
-          <img src={aerialImg.url} alt="Aerial view of Parihar Niwas among the hills of Himachal Pradesh" className="rounded-3xl shadow-xl w-full h-full object-cover aspect-[4/3]" loading="lazy" />
+          <img src={frontImg} alt="Front view of Parihar Niwas residence in Kandaghat" className="rounded-3xl shadow-xl w-full h-full object-cover aspect-[4/3]" loading="lazy" />
+          <img src={aerialImg} alt="Aerial view of Parihar Niwas among the hills of Himachal Pradesh" className="rounded-3xl shadow-xl w-full h-full object-cover aspect-[4/3]" loading="lazy" />
         </div>
       </section>
 

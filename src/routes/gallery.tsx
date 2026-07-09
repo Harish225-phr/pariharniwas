@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { X } from "lucide-react";
-import frontImg from "@/assets/parihar-niwas-front.png.asset.json";
-import aerialImg from "@/assets/parihar-niwas-aerial.png.asset.json";
+import frontImg from "@/assets/parihar-niwas-front.png";
+import aerialImg from "@/assets/parihar-niwas-aerial.png";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { PageHero } from "@/components/page-hero";
@@ -16,8 +16,8 @@ export const Route = createFileRoute("/gallery")({
       { property: "og:description", content: "Photos of Parihar Niwas and its hillside surroundings in Kandaghat." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/gallery" },
-      { property: "og:image", content: aerialImg.url },
-      { name: "twitter:image", content: aerialImg.url },
+      { property: "og:image", content: aerialImg },
+      { name: "twitter:image", content: aerialImg },
     ],
     links: [{ rel: "canonical", href: "/gallery" }],
   }),
@@ -25,12 +25,12 @@ export const Route = createFileRoute("/gallery")({
 });
 
 const items = [
-  { src: aerialImg.url, alt: "Aerial view of Parihar Niwas surrounded by pine forests in Kandaghat", span: "md:col-span-2 md:row-span-2" },
-  { src: frontImg.url, alt: "Front facade of Parihar Niwas with red roof under Himachal sky" },
-  { src: aerialImg.url, alt: "Parihar Niwas nestled in the peaceful hills of Himachal Pradesh" },
-  { src: frontImg.url, alt: "Parihar Niwas verandah overlooking the Kandaghat valley", span: "md:col-span-2" },
-  { src: aerialImg.url, alt: "Parihar Niwas seen from above with the hillside behind" },
-  { src: frontImg.url, alt: "Details of Parihar Niwas — timber windows and whitewashed walls" },
+  { src: aerialImg, alt: "Aerial view of Parihar Niwas surrounded by pine forests in Kandaghat", span: "md:col-span-2 md:row-span-2" },
+  { src: frontImg, alt: "Front facade of Parihar Niwas with red roof under Himachal sky" },
+  { src: aerialImg, alt: "Parihar Niwas nestled in the peaceful hills of Himachal Pradesh" },
+  { src: frontImg, alt: "Parihar Niwas verandah overlooking the Kandaghat valley", span: "md:col-span-2" },
+  { src: aerialImg, alt: "Parihar Niwas seen from above with the hillside behind" },
+  { src: frontImg, alt: "Details of Parihar Niwas — timber windows and whitewashed walls" },
 ];
 
 function Gallery() {

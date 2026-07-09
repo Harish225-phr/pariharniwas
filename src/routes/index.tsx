@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Mountain, Wind, Sunrise, Leaf, Sparkles, ArrowRight, TreePine, Compass } from "lucide-react";
 import { useEffect } from "react";
 
-import frontImg from "@/assets/parihar-niwas-front.png.asset.json";
-import aerialImg from "@/assets/parihar-niwas-aerial.png.asset.json";
+import frontImg from "@/assets/parihar-niwas-front.png";
+import aerialImg from "@/assets/parihar-niwas-aerial.png";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -16,10 +16,10 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "A private family residence in the peaceful hills of Kandaghat, Himachal Pradesh." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
-      { property: "og:image", content: aerialImg.url },
+      { property: "og:image", content: aerialImg },
       { name: "twitter:title", content: "Parihar Niwas | Kandaghat | Himachal Pradesh" },
       { name: "twitter:description", content: "A private family residence in the peaceful hills of Kandaghat, Himachal Pradesh." },
-      { name: "twitter:image", content: aerialImg.url },
+      { name: "twitter:image", content: aerialImg },
     ],
     links: [{ rel: "canonical", href: "/" }],
     scripts: [
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/")({
             postalCode: "173222",
             addressCountry: "IN",
           },
-          image: [frontImg.url, aerialImg.url],
+          image: [frontImg, aerialImg],
         }),
       },
     ],
@@ -83,13 +83,13 @@ function Index() {
       <section className="relative h-[100svh] w-full overflow-hidden">
         <div className="absolute inset-0 animate-slow-zoom">
           <img
-            src={aerialImg.url}
+            src={frontImg}
             alt="Parihar Niwas private residence set amid forested hills of Kandaghat, Himachal Pradesh"
             className="h-full w-full object-cover"
             fetchPriority="high"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
         <div className="relative h-full flex items-center justify-center px-6">
           <div className="text-center max-w-3xl">
             <p className="animate-fade-up text-xs md:text-sm tracking-[0.3em] uppercase text-white/80 mb-6">
@@ -139,7 +139,7 @@ function Index() {
       <section className="py-20 md:py-24 px-6 bg-beige/40">
         <div className="mx-auto max-w-6xl grid md:grid-cols-2 gap-12 items-center">
           <div className="rounded-3xl overflow-hidden shadow-xl" data-reveal>
-            <img src={frontImg.url} alt="Front elevation of Parihar Niwas with its red roof and covered verandah" className="w-full h-full object-cover" loading="lazy" />
+            <img src={frontImg} alt="Front elevation of Parihar Niwas with its red roof and covered verandah" className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div data-reveal>
             <p className="text-xs tracking-[0.3em] uppercase text-forest mb-4">The Residence</p>
@@ -178,7 +178,7 @@ function Index() {
             </Link>
           </div>
           <div className="rounded-3xl overflow-hidden shadow-xl aspect-[4/3]" data-reveal>
-            <img src={aerialImg.url} alt="Aerial view of Parihar Niwas showing its position on the Kandaghat hillside" className="w-full h-full object-cover" loading="lazy" />
+            <img src={aerialImg} alt="Aerial view of Parihar Niwas showing its position on the Kandaghat hillside" className="w-full h-full object-cover" loading="lazy" />
           </div>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { PageHero } from "@/components/page-hero";
 import { MAPS_LINK, MAPS_EMBED } from "@/lib/constants";
-import aerialImg from "@/assets/parihar-niwas-aerial.png.asset.json";
+import aerialImg from "@/assets/parihar-niwas-aerial.png";
 
 export const Route = createFileRoute("/location")({
   head: () => ({
@@ -15,8 +15,8 @@ export const Route = createFileRoute("/location")({
       { property: "og:description", content: "22QX+463, Kandaghat, Himachal Pradesh 173222, India." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/location" },
-      { property: "og:image", content: aerialImg.url },
-      { name: "twitter:image", content: aerialImg.url },
+      { property: "og:image", content: aerialImg },
+      { name: "twitter:image", content: aerialImg },
     ],
     links: [{ rel: "canonical", href: "/location" }],
     scripts: [

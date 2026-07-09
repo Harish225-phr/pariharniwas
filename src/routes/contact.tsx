@@ -4,7 +4,7 @@ import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { PageHero } from "@/components/page-hero";
 import { MAPS_LINK } from "@/lib/constants";
-import frontImg from "@/assets/parihar-niwas-front.png.asset.json";
+import frontImg from "@/assets/parihar-niwas-front.png";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -15,8 +15,8 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: "Address for Parihar Niwas in Kandaghat, Himachal Pradesh." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/contact" },
-      { property: "og:image", content: frontImg.url },
-      { name: "twitter:image", content: frontImg.url },
+      { property: "og:image", content: frontImg },
+      { name: "twitter:image", content: frontImg },
     ],
     links: [{ rel: "canonical", href: "/contact" }],
   }),

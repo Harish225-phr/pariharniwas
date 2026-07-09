@@ -3,7 +3,7 @@ import { Mountain, Wind, Sunrise, Leaf, Sparkles, TreePine, Bird, CloudSun } fro
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { PageHero } from "@/components/page-hero";
-import aerialImg from "@/assets/parihar-niwas-aerial.png.asset.json";
+import aerialImg from "@/assets/parihar-niwas-aerial.png";
 
 export const Route = createFileRoute("/surroundings")({
   head: () => ({
@@ -14,8 +14,8 @@ export const Route = createFileRoute("/surroundings")({
       { property: "og:description", content: "Mountain views, pine forests and peaceful landscapes around Parihar Niwas in Kandaghat." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/surroundings" },
-      { property: "og:image", content: aerialImg.url },
-      { name: "twitter:image", content: aerialImg.url },
+      { property: "og:image", content: aerialImg },
+      { name: "twitter:image", content: aerialImg },
     ],
     links: [{ rel: "canonical", href: "/surroundings" }],
   }),
