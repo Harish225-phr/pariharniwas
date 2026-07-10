@@ -60,6 +60,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "Parihar Niwas" },
       { name: "robots", content: "index, follow" },
+      { name: "google-site-verification", content: "K_ZOBKy8GOYjydl0vwAMN_E8yQZWIdjZFdTzljSIxnU" },
       { name: "keywords", content: "Parihar Niwas, Parihar Niwas Kandaghat, Parihar Niwas Himachal Pradesh, Parihar Niwas Solan, Kandaghat Residence, 22QX+463, Kandaghat 173222, Private Residence Kandaghat, Mountain Home Himachal Pradesh" },
       { property: "og:site_name", content: "Parihar Niwas" },
       { property: "og:locale", content: "en_IN" },
